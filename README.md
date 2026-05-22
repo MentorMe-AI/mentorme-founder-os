@@ -7,13 +7,13 @@ A free Claude Code skill from **[MentorMe](https://mentorme.com)** — the AI co
 ## Install
 
 ```bash
-npx skills add italocampilii/mentorme-founder-os
+npx skills add acromatico36/mentorme-founder-os
 ```
 
 Or clone manually:
 
 ```bash
-git clone https://github.com/italocampilii/mentorme-founder-os ~/.claude/skills/mentorme-founder-os
+git clone https://github.com/acromatico36/mentorme-founder-os ~/.claude/skills/mentorme-founder-os
 ```
 
 ## The Five Coaches

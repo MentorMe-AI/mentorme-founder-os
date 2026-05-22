@@ -87,13 +87,13 @@ A no-bullshit 7-question check used when the week feels off. Phoenix won't accep
 ## Installation
 
 ```bash
-npx skills add italocampilii/mentorme-founder-os
+npx skills add acromatico36/mentorme-founder-os
 ```
 
 Or manually clone into your Claude skills directory:
 
 ```bash
-git clone https://github.com/italocampilii/mentorme-founder-os ~/.claude/skills/mentorme-founder-os
+git clone https://github.com/acromatico36/mentorme-founder-os ~/.claude/skills/mentorme-founder-os
 ```
 
 ---
